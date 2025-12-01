@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/AssetsPacks/TwoBitMachines/FlareEngine/Demo/Scenes/FlareDemo.unity
+    guid: 64cd99dc440b62148a05656a42cba4f3
+  - enabled: 0
+    path: Assets/AssetsPacks/TwoBitMachines/FlareEngine/Demo/Scenes/FlareDemo2.unity
+    guid: c87657fc0a44c2243914ee3f56f062c0
+  - enabled: 0
+    path: 
+    guid: 00000000000000000000000000000000
+  - enabled: 0
+    path: Assets/AssetsPacks/TwoBitMachines/Safire2DCamera/Demo/SafireDemo.unity
+    guid: 8fa6a0b65d7075b48bb242cc2d0a6961
+  - enabled: 0
+    path: Assets/AssetsPacks/TwoBitMachines/FlareEngine/Demo/Scenes/TidBits/SceneDoors/SceneDoorA.unity
+    guid: e92a01020b13862488d349b5ca87b97d
+  - enabled: 0
+    path: Assets/AssetsPacks/TwoBitMachines/FlareEngine/Demo/Scenes/TidBits/SceneDoors/SceneDoorB.unity
+    guid: d8765b8fa7137fc46a76fb57aebb0721
+  - enabled: 1
+    path: Assets/Scenes/Start.unity
+    guid: c104013b5c8045942b388031c75aaa61
+  - enabled: 0
+    path: Assets/Prefabs/Enemy/Scencs/Loading.unity
+    guid: 5c1889310e6519e42931acbaa4a8cee3
+  - enabled: 1
+    path: Assets/Scenes/Enter.unity
+    guid: e74af2a0a3837f94889b378cefb76512
+  - enabled: 1
+    path: Assets/Scenes/GameLevel01.unity
+    guid: b9db748680f6e80469c905e7378bf56b
+  - enabled: 1
+    path: Assets/Scenes/GameLevel02.unity
+    guid: b7d1dbc0174ea034f821b3a79049033a
+  - enabled: 1
+    path: Assets/Scenes/GameLevel03.unity
+    guid: cafb6f36df8da1b4ca31433cb6194b72
+  - enabled: 0
+    path: 
+    guid: 00000000000000000000000000000000
+  m_configObjects:
+    com.unity.input.settings: {fileID: 11400000, guid: 15d72b83cfafd24459aa7a42d5d0fd2c, type: 2}
